@@ -293,8 +293,8 @@
             <h2 class="stitle mb-0 rv">My <span style="color:var(--accent)">Projects</span></h2>
             <div class="ftabs rv" style="margin-top:28px;">
                 <button class="ftab" data-filter="all"><span>All</span></button>
-                 <button class="ftab act" data-filter="adobexd"><span>Adobe XD</span></button>
-                <button class="ftab" data-filter="figma"><span>Figma</span></button>
+                 <button class="ftab " data-filter="adobexd"><span>Adobe XD</span></button>
+                <button class="ftab act" data-filter="figma"><span>Figma</span></button>
                   <button class="ftab" data-filter="illustrator"><span>Illustrator</span></button>
                 <button class="ftab " data-filter="html"><span>HTML</span></button>
                 <button class="ftab" data-filter="css"><span>CSS</span></button>
@@ -1365,7 +1365,7 @@
                 filterCards(btn.dataset.filter);
             });
         });
-        filterCards('adobexd');
+        filterCards('figma');
 
         /* ══ PROJECT CARD CLICK → open link ══ */
         document.querySelectorAll('.pc').forEach(card => {
